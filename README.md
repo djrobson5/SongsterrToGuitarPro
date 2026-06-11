@@ -1,4 +1,4 @@
-# songsterr_dl
+# SongsterrToGuitarPro
 
 [![Latest release](https://img.shields.io/github/v/release/djrobson5/SongsterrToGuitarPro)](https://github.com/djrobson5/SongsterrToGuitarPro/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
