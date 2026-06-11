@@ -1,5 +1,10 @@
 # songsterr_dl
 
+[![Latest release](https://img.shields.io/github/v/release/djrobson5/SongsterrToGuitarPro)](https://github.com/djrobson5/SongsterrToGuitarPro/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Platform](https://img.shields.io/badge/standalone-Windows-0078D6?logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white)
+
 A small local tool that downloads a [Songsterr](https://www.songsterr.com) tab
 and saves it as a **Guitar Pro 5 (`.gp5`)** file you can open in Guitar Pro or
 [TuxGuitar](https://www.tuxguitar.app/) (free).
@@ -10,6 +15,8 @@ file** to grab, so this tool fetches that note data and *reconstructs* a `.gp5`
 from it. Songsterr's note model lines up closely with the Guitar Pro format
 (string/fret, durations, bends, tuplets, etc.), so the reconstruction is
 faithful.
+
+![SongsterrToGuitarPro GUI — paste Songsterr URLs or song IDs and download .gp5 files](docs/screenshot.png)
 
 ## Standalone app (Windows) — no Python needed
 

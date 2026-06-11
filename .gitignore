@@ -11,6 +11,9 @@ downloads/
 *.gp5
 *.songsterr.json
 
+# Loose timestamped screenshots in the root (the committed copy lives in docs/)
+Screenshot *.png
+
 # Editor / tooling local config
 .claude/
 
