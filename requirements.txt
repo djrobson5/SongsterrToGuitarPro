@@ -1,0 +1,1 @@
+PyGuitarPro>=0.9

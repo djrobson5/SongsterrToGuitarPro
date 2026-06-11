@@ -1,0 +1,23 @@
+# Standalone binary — distributed via GitHub Releases, not committed
+SongsterrToGuitarPro.exe
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Local sample/output tabs
+downloads/
+*.gp5
+*.songsterr.json
+
+# Editor / tooling local config
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
